@@ -24,3 +24,7 @@ Expanding my portfolio with hands-on, impactful data projects
 Tools & Technologies
 Python | Java | javascript | HTML5 | CSS | SQL | C | C++ | Git 
 ```
+
+## Beginner documentation
+
+- [About this repository and editing guide](docs/01-project-overview.md)
